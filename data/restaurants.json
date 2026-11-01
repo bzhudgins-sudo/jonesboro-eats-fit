@@ -1,7 +1,7 @@
 {
- "generated": "2026-10-24",
+ "generated": "2026-11-01",
  "source": "https://cdn.doordash.com/sitemaps/sitemaps/sitemap-doordash-ar-stores.xml (public DoorDash store sitemap, URLs whose slug contains \"jonesboro\"; restaurant /store/ pages only, convenience/grocery excluded)",
- "doordash_store_pages": 244,
+ "doordash_store_pages": 249,
  "excluded_non_restaurants": [
   "24-hours-cart",
   "adams-market",
@@ -62,10 +62,10 @@
    "id": "arbys",
    "name": "Arby's",
    "locations": 2,
-   "doordash": "https://www.doordash.com/store/arby's-jonesboro-32316423/",
+   "doordash": "https://www.doordash.com/store/arby's-jonesboro-32316421/",
    "doordash_all": [
-    "https://www.doordash.com/store/arby's-jonesboro-32316423/",
-    "https://www.doordash.com/store/arby's-jonesboro-32316421/"
+    "https://www.doordash.com/store/arby's-jonesboro-32316421/",
+    "https://www.doordash.com/store/arby's-jonesboro-32316423/"
    ]
   },
   {
@@ -93,15 +93,6 @@
    "doordash": "https://www.doordash.com/store/auntie-annes-jonesboro-34291481/",
    "doordash_all": [
     "https://www.doordash.com/store/auntie-annes-jonesboro-34291481/"
-   ]
-  },
-  {
-   "id": "baburrito",
-   "name": "BA Burrito",
-   "locations": 1,
-   "doordash": "https://www.doordash.com/store/ba-burrito-jonesboro-488629/",
-   "doordash_all": [
-    "https://www.doordash.com/store/ba-burrito-jonesboro-488629/"
    ]
   },
   {
@@ -198,12 +189,21 @@
    "id": "burgerking",
    "name": "Burger King",
    "locations": 4,
-   "doordash": "https://www.doordash.com/store/burger-king-jonesboro-864509/",
+   "doordash": "https://www.doordash.com/store/burger-king-jonesboro-754284/",
    "doordash_all": [
+    "https://www.doordash.com/store/burger-king-jonesboro-754284/",
     "https://www.doordash.com/store/burger-king-jonesboro-864509/",
     "https://www.doordash.com/store/burger-king-jonesboro-864554/",
-    "https://www.doordash.com/store/burger-king-jonesboro-864562/",
-    "https://www.doordash.com/store/burger-king-jonesboro-754284/"
+    "https://www.doordash.com/store/burger-king-jonesboro-864562/"
+   ]
+  },
+  {
+   "id": "cakecookieco",
+   "name": "Cake & Cookie Co.",
+   "locations": 1,
+   "doordash": "https://www.doordash.com/store/cake-&-cookie-co.-jonesboro-34484763/",
+   "doordash_all": [
+    "https://www.doordash.com/store/cake-&-cookie-co.-jonesboro-34484763/"
    ]
   },
   {
@@ -246,11 +246,11 @@
    "id": "checkersrallys",
    "name": "Checkers & Rally's",
    "locations": 3,
-   "doordash": "https://www.doordash.com/store/checkers-&-rally's-jonesboro-758784/",
+   "doordash": "https://www.doordash.com/store/checkers-&-rally's-jonesboro-27949107/",
    "doordash_all": [
-    "https://www.doordash.com/store/checkers-&-rally's-jonesboro-758784/",
     "https://www.doordash.com/store/checkers-&-rally's-jonesboro-27949107/",
-    "https://www.doordash.com/store/checkers-&-rally's-jonesboro-748397/"
+    "https://www.doordash.com/store/checkers-&-rally's-jonesboro-748397/",
+    "https://www.doordash.com/store/checkers-&-rally's-jonesboro-758784/"
    ]
   },
   {
@@ -395,8 +395,8 @@
    "doordash": "https://www.doordash.com/store/dairy-queen-jonesboro-24693445/",
    "doordash_all": [
     "https://www.doordash.com/store/dairy-queen-jonesboro-24693445/",
-    "https://www.doordash.com/store/dairy-queen-jonesboro-678704/",
-    "https://www.doordash.com/store/dairy-queen-jonesboro-509032/"
+    "https://www.doordash.com/store/dairy-queen-jonesboro-509032/",
+    "https://www.doordash.com/store/dairy-queen-jonesboro-678704/"
    ]
   },
   {
@@ -601,15 +601,6 @@
    ]
   },
   {
-   "id": "greatamericancookies",
-   "name": "Great American Cookies",
-   "locations": 1,
-   "doordash": "https://www.doordash.com/store/great-american-cookies-jonesboro-34484763/",
-   "doordash_all": [
-    "https://www.doordash.com/store/great-american-cookies-jonesboro-34484763/"
-   ]
-  },
-  {
    "id": "guthrieschicken",
    "name": "Guthrie's Chicken",
    "locations": 2,
@@ -768,10 +759,10 @@
    "id": "jerseymikessubs",
    "name": "Jersey Mike's Subs",
    "locations": 2,
-   "doordash": "https://www.doordash.com/store/jersey-mike's-subs-jonesboro-37810203/",
+   "doordash": "https://www.doordash.com/store/jersey-mike's-subs-jonesboro-29840521/",
    "doordash_all": [
-    "https://www.doordash.com/store/jersey-mike's-subs-jonesboro-37810203/",
-    "https://www.doordash.com/store/jersey-mike's-subs-jonesboro-29840521/"
+    "https://www.doordash.com/store/jersey-mike's-subs-jonesboro-29840521/",
+    "https://www.doordash.com/store/jersey-mike's-subs-jonesboro-37810203/"
    ]
   },
   {
@@ -814,12 +805,12 @@
    "id": "kfc",
    "name": "KFC",
    "locations": 4,
-   "doordash": "https://www.doordash.com/store/kfc-jonesboro-2700144/",
+   "doordash": "https://www.doordash.com/store/kfc-jonesboro-2699870/",
    "doordash_all": [
-    "https://www.doordash.com/store/kfc-jonesboro-2700144/",
     "https://www.doordash.com/store/kfc-jonesboro-2699870/",
-    "https://www.doordash.com/store/kfc-jonesboro-2700383/",
-    "https://www.doordash.com/store/kfc-jonesboro-38703827/"
+    "https://www.doordash.com/store/kfc-jonesboro-38703827/",
+    "https://www.doordash.com/store/kfc-jonesboro-2700144/",
+    "https://www.doordash.com/store/kfc-jonesboro-2700383/"
    ]
   },
   {
@@ -943,10 +934,10 @@
    "id": "littlecaesars",
    "name": "Little Caesars",
    "locations": 2,
-   "doordash": "https://www.doordash.com/store/little-caesars-jonesboro-36523465/",
+   "doordash": "https://www.doordash.com/store/little-caesars-jonesboro-24945104/",
    "doordash_all": [
-    "https://www.doordash.com/store/little-caesars-jonesboro-36523465/",
-    "https://www.doordash.com/store/little-caesars-jonesboro-24945104/"
+    "https://www.doordash.com/store/little-caesars-jonesboro-24945104/",
+    "https://www.doordash.com/store/little-caesars-jonesboro-36523465/"
    ]
   },
   {
@@ -962,10 +953,10 @@
    "id": "lostpizzaco",
    "name": "Lost Pizza Co",
    "locations": 2,
-   "doordash": "https://www.doordash.com/store/lost-pizza-co-jonesboro-24925701/",
+   "doordash": "https://www.doordash.com/store/lost-pizza-co-jonesboro-24925705/",
    "doordash_all": [
-    "https://www.doordash.com/store/lost-pizza-co-jonesboro-24925701/",
-    "https://www.doordash.com/store/lost-pizza-co-jonesboro-24925705/"
+    "https://www.doordash.com/store/lost-pizza-co-jonesboro-24925705/",
+    "https://www.doordash.com/store/lost-pizza-co-jonesboro-24925701/"
    ]
   },
   {
@@ -1006,6 +997,20 @@
    ]
   },
   {
+   "id": "maverik",
+   "name": "Maverik",
+   "locations": 6,
+   "doordash": "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52486427/",
+   "doordash_all": [
+    "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52486427/",
+    "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52486297/",
+    "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52486361/",
+    "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52486428/",
+    "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52486455/",
+    "https://www.doordash.com/store/maverik---adventures-first-stop-jonesboro-52509121/"
+   ]
+  },
+  {
    "id": "mazziospizzawings",
    "name": "Mazzio's Pizza & Wings",
    "locations": 1,
@@ -1021,8 +1026,8 @@
    "doordash": "https://www.doordash.com/store/mcdonald's-jonesboro-687660/",
    "doordash_all": [
     "https://www.doordash.com/store/mcdonald's-jonesboro-687660/",
-    "https://www.doordash.com/store/mcdonald's-jonesboro-688118/",
     "https://www.doordash.com/store/mcdonald's-jonesboro-686442/",
+    "https://www.doordash.com/store/mcdonald's-jonesboro-688118/",
     "https://www.doordash.com/store/mcdonald's-jonesboro-672197/"
    ]
   },
@@ -1218,10 +1223,10 @@
    "id": "popeyeslouisianakitchen",
    "name": "Popeyes Louisiana Kitchen",
    "locations": 2,
-   "doordash": "https://www.doordash.com/store/popeyes-louisiana-kitchen-jonesboro-946355/",
+   "doordash": "https://www.doordash.com/store/popeyes-louisiana-kitchen-jonesboro-946353/",
    "doordash_all": [
-    "https://www.doordash.com/store/popeyes-louisiana-kitchen-jonesboro-946355/",
-    "https://www.doordash.com/store/popeyes-louisiana-kitchen-jonesboro-946353/"
+    "https://www.doordash.com/store/popeyes-louisiana-kitchen-jonesboro-946353/",
+    "https://www.doordash.com/store/popeyes-louisiana-kitchen-jonesboro-946355/"
    ]
   },
   {
@@ -1357,8 +1362,8 @@
    "doordash": "https://www.doordash.com/store/shipley-donuts-jonesboro-26015244/",
    "doordash_all": [
     "https://www.doordash.com/store/shipley-donuts-jonesboro-26015244/",
-    "https://www.doordash.com/store/shipley-donuts-jonesboro-25450438/",
-    "https://www.doordash.com/store/shipley-donuts-jonesboro-25272537/"
+    "https://www.doordash.com/store/shipley-donuts-jonesboro-25272537/",
+    "https://www.doordash.com/store/shipley-donuts-jonesboro-25450438/"
    ]
   },
   {
@@ -1428,15 +1433,15 @@
    "id": "sonicdrivein",
    "name": "Sonic Drive-In",
    "locations": 7,
-   "doordash": "https://www.doordash.com/store/sonic-drive-in-jonesboro-27756568/",
+   "doordash": "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432148/",
    "doordash_all": [
-    "https://www.doordash.com/store/sonic-drive-in-jonesboro-27756568/",
     "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432148/",
-    "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432165/",
     "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432171/",
     "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432173/",
-    "https://www.doordash.com/store/sonic-drive-in-jonesboro-568256/",
-    "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432169/"
+    "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432165/",
+    "https://www.doordash.com/store/sonic-drive-in-jonesboro-34432169/",
+    "https://www.doordash.com/store/sonic-drive-in-jonesboro-27756568/",
+    "https://www.doordash.com/store/sonic-drive-in-jonesboro-568256/"
    ]
   },
   {
@@ -1500,11 +1505,11 @@
    "id": "subway",
    "name": "Subway",
    "locations": 4,
-   "doordash": "https://www.doordash.com/store/subway-jonesboro-22940211/",
+   "doordash": "https://www.doordash.com/store/subway-jonesboro-22940074/",
    "doordash_all": [
+    "https://www.doordash.com/store/subway-jonesboro-22940074/",
     "https://www.doordash.com/store/subway-jonesboro-22940211/",
     "https://www.doordash.com/store/subway-jonesboro-22940229/",
-    "https://www.doordash.com/store/subway-jonesboro-22940074/",
     "https://www.doordash.com/store/subway-jonesboro-22940099/"
    ]
   },
@@ -1542,8 +1547,8 @@
    "doordash": "https://www.doordash.com/store/taco-bell-jonesboro-30396335/",
    "doordash_all": [
     "https://www.doordash.com/store/taco-bell-jonesboro-30396335/",
-    "https://www.doordash.com/store/taco-bell-jonesboro-2663496/",
-    "https://www.doordash.com/store/taco-bell-jonesboro-30396331/"
+    "https://www.doordash.com/store/taco-bell-jonesboro-30396331/",
+    "https://www.doordash.com/store/taco-bell-jonesboro-2663496/"
    ]
   },
   {
@@ -1727,6 +1732,15 @@
    "doordash_all": []
   },
   {
+   "id": "walkonssportsbistreaux",
+   "name": "Walk Ons Sports Bistreaux",
+   "locations": 1,
+   "doordash": "https://www.doordash.com/store/walk-ons-sports-bistreaux-jonesboro-52509881/",
+   "doordash_all": [
+    "https://www.doordash.com/store/walk-ons-sports-bistreaux-jonesboro-52509881/"
+   ]
+  },
+  {
    "id": "wendys",
    "name": "Wendy's",
    "locations": 3,
@@ -1750,10 +1764,10 @@
    "id": "wingstogo",
    "name": "Wings to Go",
    "locations": 2,
-   "doordash": "https://www.doordash.com/store/wings-to-go-jonesboro-29624655/",
+   "doordash": "https://www.doordash.com/store/wings-to-go-jonesboro-29624536/",
    "doordash_all": [
-    "https://www.doordash.com/store/wings-to-go-jonesboro-29624655/",
-    "https://www.doordash.com/store/wings-to-go-jonesboro-29624536/"
+    "https://www.doordash.com/store/wings-to-go-jonesboro-29624536/",
+    "https://www.doordash.com/store/wings-to-go-jonesboro-29624655/"
    ]
   },
   {
